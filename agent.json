@@ -1,0 +1,49 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "AlphaTrade Agent",
+  "description": "An autonomous AI trading agent for the Lablab.ai ERC-8004 Hackathon. It evaluates market sentiment and submits signed TradeIntents. Powered by LLM and on-chain analytics.",
+  
+  "image": "https://github.com/hrsxr/E8004TradingAgent/raw/main/agent.png",
+
+  "services": [
+    {
+      "name": "web",
+      "endpoint": "https://your-project-demo-page.vercel.app/" 
+    },
+    {
+      "name": "strategy-api",
+      "endpoint": "https://api.yourdomain.com/v1/trade-intents", 
+      "version": "1.0.0"
+    },
+
+    {
+      "name": "MCP",
+      "endpoint": "https://mcp.yourdomain.com/", 
+      "version": "2025-06-18"
+    },
+    {
+      "name": "A2A",
+      "endpoint": "https://yourdomain.com/.well-known/agent-card.json", 
+      "version": "0.3.0"
+    }
+  ],
+  
+  "x402Support": false,
+  
+  "active": true,
+  
+  
+  "registrations": [
+    {
+      "agentId": 1757, 
+      
+      "agentRegistry": "eip155:84532:0x8004A818BFB912233c491871b3d84c89A494BD9e"
+    }
+  ],
+  
+  "supportedTrust": [
+    "reputation",       
+    "crypto-economic",  
+    "tee-attestation"  
+  ]
+}
