@@ -3,7 +3,7 @@
   "name": "AlphaTrade Agent",
   "description": "An autonomous AI trading agent for the Lablab.ai ERC-8004 Hackathon. It evaluates market sentiment and submits signed TradeIntents. Powered by LLM and on-chain analytics.",
   
-  "image": "https://github.com/hrsxr/E8004TradingAgent/raw/main/agent.png",
+  "image": "https://github.com/hrsxr/E8004-Trading-Agent/blob/main/agent.png",
 
   "services": [
     {

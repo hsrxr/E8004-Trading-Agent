@@ -55,7 +55,7 @@ def register_my_agent(agent_uri: str):
     
     # 发送交易
     try:
-        tx_hash = w3.eth.send_raw_transaction(signed_tx.rawTransaction)
+        tx_hash = w3.eth.send_raw_transaction(signed_tx.raw_transaction)
         print(f"交易已发送! Hash: {tx_hash.hex()}")
         
         # 等待交易确认
@@ -70,5 +70,5 @@ def register_my_agent(agent_uri: str):
 
 if __name__ == "__main__":
     # 替换为你实际的 Agent JSON 文件的 URL (IPFS 或 HTTPS 均可)
-    MY_AGENT_URI = "https://raw.githubusercontent.com/your-repo/agent-data/main/agent.json" 
+    MY_AGENT_URI = "https://github.com/hsrxr/E8004-Trading-Agent" 
     register_my_agent(MY_AGENT_URI)
